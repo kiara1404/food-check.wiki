@@ -2,7 +2,7 @@
 
 Vandaag hebben we de eindopdracht te horen gekregen. Ik heb gekozen voor de foodie user story:
 
-`
+
 ### Healthy Food Checker
 #### User story:
 Als foodie, wil ik tijdens het boodschappen doen een product kunnen scannen, zodat ik meer informatie over het product kan lezen en een goede keuze kan maken of het bij mijn dieet past.
@@ -17,4 +17,3 @@ Er is een JSON-API beschikbaar om de productgegevens te kunnen lezen op basis va
 De Healty Food Checker is gebaat bij mensen die ontbrekende data wil toevoegen aan het systeem. Informatie toevoegen kan ook met de Open Food Facts API.
 
 Dit is de Open Food Facts API https://nl.openfoodfacts.org/data
-`
