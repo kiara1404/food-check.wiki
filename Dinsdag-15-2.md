@@ -2,8 +2,8 @@
 
 Wat wil moet ik nog doen?
 * Styling responsive maken. Het is nu alleen voor mobiel ontworpen. Grotere formaten ziet er nog lelijk uit.
-* Knoppen werkend maken.
-* Barcode scanner werkend krijgen.
+* ~~Knoppen werkend maken.~~ (werkt alleen nog maar voor één knop... )
+* ~~Barcode scanner werkend krijgen.~~
 * Loading state
 * empty state
 * error state
@@ -91,3 +91,5 @@ function changeDisplay() {
 }
 })
 ```
+
+Ik wil ook graag nog aan de detail pagina een opslaan knop toevoegen.
