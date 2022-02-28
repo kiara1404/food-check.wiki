@@ -117,4 +117,4 @@ function changeDisplay() {
 
 ```
 
-Verder heb ik ervoor gezorgd dat de camera pas aan gaat wanneer er op de scan knop gedrukt wordt. Voorheen ging de camera al aan wanneer de pagina geladen werd.
+Verder heb ik ervoor gezorgd dat de camera pas aan gaat wanneer er op de scan knop gedrukt wordt. Voorheen ging de camera al aan wanneer de pagina geladen werd. Dit was een kwestie van de bestaande code opdelen in een aparte functie ook weer.
