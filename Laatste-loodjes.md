@@ -42,4 +42,10 @@ export function updateUI(route){
     activeSection.classList.add('active')
 }
 
+//dit staat dan in de routie functie;
+            'scan': () => {
+                updateUI('scanner')
+                console.log('test')
+                startScanner()
+            },
 ```
