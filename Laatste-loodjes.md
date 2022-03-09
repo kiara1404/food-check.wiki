@@ -10,6 +10,33 @@ de vraag is nu, wat moet er als feedback naar de gebruiker gegeven worden?
 * Wanneer de code wel gelezen is maar er geen product gevonden kan worden > 'Sorry, het product kan niet gevonden worden > Scan een andere barcode.
 * Wanneer de barcode detector geen code kan lezen > timeOut na bepaalde tijd > Er kon geen barcode gescand worden > Scan het product nog een keer 
 
+Ik heb een error state ingebouwd alleen loop ik tegen het probleem aan dat de content die geladen moet worden als er een erro is, niet zichbaar is.
+Er zit iets met de render functie wat in de war raakt, alleen ik weet niet zo goed wat.
+```js
+//ik heb de opbouw van deze fuctie gezien bij: https://github.com/dannyfrelink/foodie-app/blob/main/scripts/checkBarcode.js
+
+export async function verifyBarcode(data) {
+   if (data.status_verbose === 'product found') {
+      getProduct()
+
+   } else {
+      productNotFound()
+   }
+}
+
+ 'products/:code': code => {
+                getProduct(code).then(data => {
+                    verifyBarcode(data)
+                    stopScanner()
+                    renderData(data, code)
+                   updateUI('markup')
+                 
+                    
+                    
+
+                })
+```
+
 ### Refactor code
 
 Ik heb aardig wat code moeten refactoren;
