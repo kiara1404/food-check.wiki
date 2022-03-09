@@ -47,5 +47,40 @@ export function updateUI(route){
                 updateUI('scanner')
                 console.log('test')
                 startScanner()
-            },
+            }
+
+// overbodige functie
+
+export function deleteMarkup() {
+    const markup = document.querySelector('.markup')
+
+    if (markup) {
+        markup.style.display = 'none';
+        spinner.style.display = 'flex'
+
+    }
+```
+
+### Loader aangepast
+
+```js
+export function loader() {
+    const state = document.readyState
+    if (state == 'complete') {
+        spinner.style.display = 'none'
+}
+
+is nu 
+
+export function state() {
+    const spinner = document.querySelector('.loading')
+
+    const state = document.readyState
+    console.log(state)
+    if (state === 'complete') {
+        spinner.classList.add('hide')
+    }
+}
+
+
 ```
