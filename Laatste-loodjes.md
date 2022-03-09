@@ -23,7 +23,7 @@ export async function verifyBarcode(data) {
       productNotFound()
    }
 }
-
+// DEEL VD ROUTING
  'products/:code': code => {
                 getProduct(code).then(data => {
                     verifyBarcode(data)
