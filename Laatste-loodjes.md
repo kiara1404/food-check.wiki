@@ -11,3 +11,35 @@ de vraag is nu, wat moet er als feedback naar de gebruiker gegeven worden?
 * Wanneer de barcode detector geen code kan lezen > timeOut na bepaalde tijd > Er kon geen barcode gescand worden > Scan het product nog een keer 
 
 ### Refactor code
+
+Ik heb aardig wat code moeten refactoren;
+
+#### Geen inline CSS 
+Ik heb alle functies die inline CSS gebruikten omgezet naar het gebruik van classList. En doordat ik  nu gebruik maak van de routing, heb ik een updateUI functie geschreven, dit maakte een paar functies overbodig. Hieronder een voorbeeldje
+
+```js
+// deze functie had ik in eerste instantie geschreven
+function changeDisplay() {
+    let buttons = document.querySelector('.btn-primary')
+    let products = document.querySelector('.products')
+    let img = document.querySelector('.image')
+    let scanner = document.querySelector('.scanner')
+
+    buttons.style.display = 'none';
+    products.style.display = 'none';
+    img.style.display = 'none';
+    scanner.style.display = 'block'
+}
+// deze functie heb ik overgenomen van het voorbeeld van Joost: https://github.com/cmda-minor-web/web-app-from-scratch-2021/blob/master/examples/modules/static/js/modules/ui.js
+export function updateUI(route){
+    const sections = document.querySelectorAll('section');
+    const activeSection = document.querySelector(`[data-route=${route}]`);
+    console.log(activeSection)
+    sections.forEach(section => {
+        section.classList.remove('active')
+    });
+
+    activeSection.classList.add('active')
+}
+
+```
